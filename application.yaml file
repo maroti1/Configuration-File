@@ -1,1 +1,17 @@
+spring:
+  application:
+    name: demo
 
+  datasource:
+    url: jdbc:postgresql://localhost:5432/springbootDb
+    username: postgres
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        
